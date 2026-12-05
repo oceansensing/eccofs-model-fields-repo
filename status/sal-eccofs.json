@@ -1,0 +1,353 @@
+{
+ "schema": 1,
+ "product": "sal-eccofs",
+ "title": "ECCOFS salinity at Mercator's depths, daily means",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:24:27Z",
+ "updated": "2026-12-05T07:27:50Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-01T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "sal-eccofs-0m.json": {
+   "bytes": 12517540,
+   "sha256": "616ebe4fbb25866c6b793cef9d1168345d8d092198e58d2cadabc974ae68769d"
+  },
+  "sal-eccofs-0m.v20261206T1200Z.json": {
+   "bytes": 12517227
+  },
+  "sal-eccofs-1062m.json": {
+   "bytes": 12360718,
+   "sha256": "e0d7a8dfe957d9a54c914e861d09a8b9e3e2b42836a3d68fa016037e94777eaa"
+  },
+  "sal-eccofs-1062m.v20261206T1200Z.json": {
+   "bytes": 12359163
+  },
+  "sal-eccofs-10m.json": {
+   "bytes": 12509963,
+   "sha256": "9be36af93f6ecfaf218e8fa1976500a2404a6524092341cffd41e59910582f54"
+  },
+  "sal-eccofs-10m.v20261206T1200Z.json": {
+   "bytes": 12509877
+  },
+  "sal-eccofs-110m.json": {
+   "bytes": 12437006,
+   "sha256": "d31bf1fa83d3a8c503797f8eef3cfb3b6074a15ad697433e48bdbe99dc122255"
+  },
+  "sal-eccofs-110m.v20261206T1200Z.json": {
+   "bytes": 12436472
+  },
+  "sal-eccofs-11m.json": {
+   "bytes": 12508209,
+   "sha256": "145030ec95a7ef38622a27b624e699e16d0b6296032803d7bd850b5815c73e01"
+  },
+  "sal-eccofs-11m.v20261206T1200Z.json": {
+   "bytes": 12507899
+  },
+  "sal-eccofs-1245m.json": {
+   "bytes": 12360240,
+   "sha256": "e19d20488540174344fc6cbda9ed64c1400ff04d53bcf56780737befaecd7df3"
+  },
+  "sal-eccofs-1245m.v20261206T1200Z.json": {
+   "bytes": 12359865
+  },
+  "sal-eccofs-131m.json": {
+   "bytes": 12432050,
+   "sha256": "4dc82abeac081fdc749746ed5f51ee3f2894aff9a5ad31b22fbf37ca93a63b2a"
+  },
+  "sal-eccofs-131m.v20261206T1200Z.json": {
+   "bytes": 12430999
+  },
+  "sal-eccofs-13m.json": {
+   "bytes": 12506171,
+   "sha256": "6641266480db9aa49e0f81bbd90157b9fb098b2f3ee7fe01056367d9ad5eba5a"
+  },
+  "sal-eccofs-13m.v20261206T1200Z.json": {
+   "bytes": 12505792
+  },
+  "sal-eccofs-1452m.json": {
+   "bytes": 12354421,
+   "sha256": "d7b7191251fbcd2805911510d5c72845beef238766deaa9601c634090fc9f578"
+  },
+  "sal-eccofs-1452m.v20261206T1200Z.json": {
+   "bytes": 12353704
+  },
+  "sal-eccofs-156m.json": {
+   "bytes": 12426245,
+   "sha256": "95829bce623ca490907a84bf938754d14e46f362163be74b2abc4e86c86ce769"
+  },
+  "sal-eccofs-156m.v20261206T1200Z.json": {
+   "bytes": 12426256
+  },
+  "sal-eccofs-1684m.json": {
+   "bytes": 12346473,
+   "sha256": "f5ad5a67013335e49947f942931a9db9dc4ace91bb80e5be76160afacfcb97f3"
+  },
+  "sal-eccofs-1684m.v20261206T1200Z.json": {
+   "bytes": 12346234
+  },
+  "sal-eccofs-16m.json": {
+   "bytes": 12503850,
+   "sha256": "58aafc72ae4aff7c71376ed196aa9e7f0f28211609dadf290e4a89125032dc1c"
+  },
+  "sal-eccofs-16m.v20261206T1200Z.json": {
+   "bytes": 12503528
+  },
+  "sal-eccofs-186m.json": {
+   "bytes": 12418602,
+   "sha256": "669bc16f2245ed84b4073904354fdbc54968e1b691cf71cecabbc78ea91f2a14"
+  },
+  "sal-eccofs-186m.v20261206T1200Z.json": {
+   "bytes": 12418818
+  },
+  "sal-eccofs-18m.json": {
+   "bytes": 12500540,
+   "sha256": "1a6d8f3c061469f63670d5d7244a53fedf609c52ffb056344f11a21aff99af85"
+  },
+  "sal-eccofs-18m.v20261206T1200Z.json": {
+   "bytes": 12500654
+  },
+  "sal-eccofs-1942m.json": {
+   "bytes": 12309550,
+   "sha256": "c5fdab68107e015c1d849b387fe8f4c618c62d5c2a1ee36e6890e7d167db0eba"
+  },
+  "sal-eccofs-1942m.v20261206T1200Z.json": {
+   "bytes": 12309490
+  },
+  "sal-eccofs-2225m.json": {
+   "bytes": 12301107,
+   "sha256": "1e5cbf67435010dbf997cbb3b40b308dd24a4d7978f6309a9edafc00a561a0d7"
+  },
+  "sal-eccofs-2225m.v20261206T1200Z.json": {
+   "bytes": 12300636
+  },
+  "sal-eccofs-222m.json": {
+   "bytes": 12413014,
+   "sha256": "523d34e1e26708112f0a9135bbf8659f09cefb7036286730d50fa19d0728c2e3"
+  },
+  "sal-eccofs-222m.v20261206T1200Z.json": {
+   "bytes": 12412124
+  },
+  "sal-eccofs-22m.json": {
+   "bytes": 12496456,
+   "sha256": "94dd31ff0b3ea1b2b158920a34bf3a2c157cf0d246f22b8b76350989cca60ece"
+  },
+  "sal-eccofs-22m.v20261206T1200Z.json": {
+   "bytes": 12496333
+  },
+  "sal-eccofs-2533m.json": {
+   "bytes": 12327738,
+   "sha256": "ecad0dda81c2e9c4123970b52823201a4837aa1af0b29b406ce88fed63376cfb"
+  },
+  "sal-eccofs-2533m.v20261206T1200Z.json": {
+   "bytes": 12327746
+  },
+  "sal-eccofs-25m.json": {
+   "bytes": 12492519,
+   "sha256": "49cdcd4eaace36fd86acc90a92136a51eccddd7977bf6d4f15387c78109603e8"
+  },
+  "sal-eccofs-25m.v20261206T1200Z.json": {
+   "bytes": 12491886
+  },
+  "sal-eccofs-266m.json": {
+   "bytes": 12407244,
+   "sha256": "80f30cc2df4577bc621e5d98313e41e4e9806abee6de836fbd5d8ed543029c21"
+  },
+  "sal-eccofs-266m.v20261206T1200Z.json": {
+   "bytes": 12407339
+  },
+  "sal-eccofs-2866m.json": {
+   "bytes": 12288640,
+   "sha256": "510e95c13a2c09cc671b066ba1a4590d4e644634764408fd8cdcbd1f0e765a0e"
+  },
+  "sal-eccofs-2866m.v20261206T1200Z.json": {
+   "bytes": 12288665
+  },
+  "sal-eccofs-29m.json": {
+   "bytes": 12488006,
+   "sha256": "254f899a3824a0ab72d7b905e47e4810d320c28d03ee7ce582fffd5d7523288d"
+  },
+  "sal-eccofs-29m.v20261206T1200Z.json": {
+   "bytes": 12488046
+  },
+  "sal-eccofs-2m.json": {
+   "bytes": 12517580,
+   "sha256": "700d176113b3fac40b3cab0814f1051ebda516c0ef6169c7c5df3a67182dbf09"
+  },
+  "sal-eccofs-2m.v20261206T1200Z.json": {
+   "bytes": 12517227
+  },
+  "sal-eccofs-318m.json": {
+   "bytes": 12403688,
+   "sha256": "77ca21db3e69997637cdf360456006c375276f581b602abf72d1826409f6f7d6"
+  },
+  "sal-eccofs-318m.v20261206T1200Z.json": {
+   "bytes": 12403139
+  },
+  "sal-eccofs-3221m.json": {
+   "bytes": 12179679,
+   "sha256": "757c21da28f031f48061c497918d19e06ece38cca4e92b2f0a9dd301fdc15a3a"
+  },
+  "sal-eccofs-3221m.v20261206T1200Z.json": {
+   "bytes": 12179360
+  },
+  "sal-eccofs-34m.json": {
+   "bytes": 12482967,
+   "sha256": "4e269508355b18f7844efca2d6591c13b46620aead26190c3093c385e33a22d3"
+  },
+  "sal-eccofs-34m.v20261206T1200Z.json": {
+   "bytes": 12482659
+  },
+  "sal-eccofs-3597m.json": {
+   "bytes": 12186704,
+   "sha256": "09900871bdeebc0e0d1d4263c807f3386cc91383f8901d8b0e27dec0aa502410"
+  },
+  "sal-eccofs-3597m.v20261206T1200Z.json": {
+   "bytes": 12186399
+  },
+  "sal-eccofs-380m.json": {
+   "bytes": 12399738,
+   "sha256": "b221fd4294fadd3335a51d71f2120fd2a8a84821e1d69e1f2bbead19b51941b7"
+  },
+  "sal-eccofs-380m.v20261206T1200Z.json": {
+   "bytes": 12399081
+  },
+  "sal-eccofs-3992m.json": {
+   "bytes": 12123865,
+   "sha256": "35087b77e9464abecbdf9627893838f8aea973d8d2e501f842c4d66c092580aa"
+  },
+  "sal-eccofs-3992m.v20261206T1200Z.json": {
+   "bytes": 12123335
+  },
+  "sal-eccofs-3m.json": {
+   "bytes": 12517658,
+   "sha256": "d30a7a447648e4b648eaca5a04bda5a3a071ac0a700ec04610f77e28fc78660d"
+  },
+  "sal-eccofs-3m.v20261206T1200Z.json": {
+   "bytes": 12517264
+  },
+  "sal-eccofs-40m.json": {
+   "bytes": 12477241,
+   "sha256": "6a0dfc84885eb7210f31ba6c42da8af795a86e7da6c4491dd322877dd1419587"
+  },
+  "sal-eccofs-40m.v20261206T1200Z.json": {
+   "bytes": 12476959
+  },
+  "sal-eccofs-4405m.json": {
+   "bytes": 11982818,
+   "sha256": "82742194154887376226d1b477ecdde1dfa675dfa0df2cd3ba9f02bf7f909480"
+  },
+  "sal-eccofs-4405m.v20261206T1200Z.json": {
+   "bytes": 11982303
+  },
+  "sal-eccofs-454m.json": {
+   "bytes": 12393733,
+   "sha256": "31b33c4b24460e2a99b8feb64b90f8b206084bab22d30f207137267fd40bee85"
+  },
+  "sal-eccofs-454m.v20261206T1200Z.json": {
+   "bytes": 12393166
+  },
+  "sal-eccofs-47m.json": {
+   "bytes": 12471904,
+   "sha256": "04e9fd9ed582c9a2ceeb7e9db034908a864c668f372b1889c7c110fdf24c244e"
+  },
+  "sal-eccofs-47m.v20261206T1200Z.json": {
+   "bytes": 12471307
+  },
+  "sal-eccofs-4833m.json": {
+   "bytes": 11949045,
+   "sha256": "827cb8e75e831c8c9314fbd68bec7d6f9ab20c324bb66f5890a8ebcc93f0f971"
+  },
+  "sal-eccofs-4833m.v20261206T1200Z.json": {
+   "bytes": 11949526
+  },
+  "sal-eccofs-4m.json": {
+   "bytes": 12517602,
+   "sha256": "708d5001cb6844f82d01dce5fdb7e89775de8ca277e8e5de428eb5c0880a2356"
+  },
+  "sal-eccofs-4m.v20261206T1200Z.json": {
+   "bytes": 12517273
+  },
+  "sal-eccofs-541m.json": {
+   "bytes": 12388388,
+   "sha256": "43b73ea242a841e1dda7c3d974d0ad09819d1247397ff7fc12a7724a1151c5d4"
+  },
+  "sal-eccofs-541m.v20261206T1200Z.json": {
+   "bytes": 12387743
+  },
+  "sal-eccofs-56m.json": {
+   "bytes": 12465754,
+   "sha256": "3fdc637dce0d10be792e749cff7ea631d9ec06caf1d4e3a18aee36abaa43ea96"
+  },
+  "sal-eccofs-56m.v20261206T1200Z.json": {
+   "bytes": 12464556
+  },
+  "sal-eccofs-5m.json": {
+   "bytes": 12514957,
+   "sha256": "28c1321f4f90b50eddc28ade2ffffe92663c4d7399bc7cdad9b3c20de41e3817"
+  },
+  "sal-eccofs-5m.v20261206T1200Z.json": {
+   "bytes": 12514631
+  },
+  "sal-eccofs-644m.json": {
+   "bytes": 12384032,
+   "sha256": "4887cccffbc2fdd169224d3e135bafab2708712ece24b85f21f3463fbc6ddc4f"
+  },
+  "sal-eccofs-644m.v20261206T1200Z.json": {
+   "bytes": 12383852
+  },
+  "sal-eccofs-66m.json": {
+   "bytes": 12459066,
+   "sha256": "ade84209d6bc71c9f4558f7107b29ec58ddb4f5a20f76ea989d38371d94e25f3"
+  },
+  "sal-eccofs-66m.v20261206T1200Z.json": {
+   "bytes": 12457800
+  },
+  "sal-eccofs-6m.json": {
+   "bytes": 12513226,
+   "sha256": "fbcb86f43a2004d59440cf154dc40fcef84ab36e9243ac9fca8cde6c1c75c557"
+  },
+  "sal-eccofs-6m.v20261206T1200Z.json": {
+   "bytes": 12512767
+  },
+  "sal-eccofs-763m.json": {
+   "bytes": 12378351,
+   "sha256": "155b4019ebd207959d2059e22c4540fca4f133c25046bf5f5f2de1da03baa5c9"
+  },
+  "sal-eccofs-763m.v20261206T1200Z.json": {
+   "bytes": 12378971
+  },
+  "sal-eccofs-78m.json": {
+   "bytes": 12451018,
+   "sha256": "65d5c9ec83710aac76b4afbf68c4b8aa5a67af7553a8a72157c8d0c1655fa568"
+  },
+  "sal-eccofs-78m.v20261206T1200Z.json": {
+   "bytes": 12450639
+  },
+  "sal-eccofs-8m.json": {
+   "bytes": 12511769,
+   "sha256": "6bd546e4407b40bc9d8d3fd27375d74aafbdf0c525942578f240b2d8b786476c"
+  },
+  "sal-eccofs-8m.v20261206T1200Z.json": {
+   "bytes": 12511469
+  },
+  "sal-eccofs-902m.json": {
+   "bytes": 12367900,
+   "sha256": "5ff3fd0978a5ef780a0346e6fe0fa501a0e978c65ad79983316912d5a97421e1"
+  },
+  "sal-eccofs-902m.v20261206T1200Z.json": {
+   "bytes": 12366829
+  },
+  "sal-eccofs-92m.json": {
+   "bytes": 12444852,
+   "sha256": "e3647506c7751eb05a2b88073b8c70aa5b01310164060f1a509b05605440d85a"
+  },
+  "sal-eccofs-92m.v20261206T1200Z.json": {
+   "bytes": 12444042
+  }
+ }
+}

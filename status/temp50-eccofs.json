@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "temp50-eccofs",
+ "title": "ECCOFS temperature at 50 m",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:24:27Z",
+ "updated": "2026-12-05T19:24:27Z",
+ "hour": "2026-12-05T21:00:00Z",
+ "modelRun": "2026-12-01T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-05T21:00:00Z"
+ ],
+ "files": {
+  "temp50-eccofs.json": {
+   "bytes": 12431296,
+   "sha256": "008556247fe7c6b1554aca06707ae13305c999782be00e3002883ef49ea3c862"
+  }
+ }
+}

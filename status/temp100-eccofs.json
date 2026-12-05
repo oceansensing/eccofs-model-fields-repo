@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "temp100-eccofs",
+ "title": "ECCOFS temperature at 100 m",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:24:27Z",
+ "updated": "2026-12-05T19:24:27Z",
+ "hour": "2026-12-05T21:00:00Z",
+ "modelRun": "2026-12-01T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-05T21:00:00Z"
+ ],
+ "files": {
+  "temp100-eccofs.json": {
+   "bytes": 12414689,
+   "sha256": "8077d47a406e9679e003984b24fc251866e6338fb66840d1a0d5c46fed8a67dc"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "ssh-eccofs-daily",
+ "title": "ECCOFS sea surface height, daily mean",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:24:27Z",
+ "updated": "2026-12-05T07:27:50Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-01T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "ssh-eccofs-daily.json": {
+   "bytes": 12670637,
+   "sha256": "000f3b46af12ae388cdd0d0c3f5d3436dbaf6fb5a528628b4c28823ddc145375"
+  },
+  "ssh-eccofs-daily.v20261206T1200Z.json": {
+   "bytes": 12655412
+  }
+ }
+}

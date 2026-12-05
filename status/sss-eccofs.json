@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "sss-eccofs",
+ "title": "ECCOFS sea surface salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:24:27Z",
+ "updated": "2026-12-05T19:24:27Z",
+ "hour": "2026-12-05T21:00:00Z",
+ "modelRun": "2026-12-01T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-05T21:00:00Z"
+ ],
+ "files": {
+  "sss-eccofs.json": {
+   "bytes": 12516835,
+   "sha256": "5f40b0daea142b1f7906f31a4ad2eb7e44fa5631c2453aaa087921ec8a472791"
+  }
+ }
+}

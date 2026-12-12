@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "bottomt-eccofs",
+ "title": "ECCOFS bottom temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T10:24:33Z",
+ "updated": "2026-12-12T07:30:34Z",
+ "hour": "2026-12-12T00:00:00Z",
+ "modelRun": "2026-12-08T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-12T00:00:00Z"
+ ],
+ "files": {
+  "bottomt-eccofs.json": {
+   "bytes": 11737856,
+   "sha256": "8d37e23df5839e965d88f12496492fb6e79c5bb87d03bfb3582f94aa132bf37b"
+  }
+ }
+}

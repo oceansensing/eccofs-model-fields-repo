@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "emp-eccofs",
+ "title": "ECCOFS evaporation less precipitation, daily mean",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T10:24:33Z",
+ "updated": "2026-12-12T07:30:34Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-08T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "emp-eccofs.json": {
+   "bytes": 11943383,
+   "sha256": "a6b339c37c88fb9c4a0a439606306268d9785061290034387591e75331f9ec51"
+  }
+ }
+}

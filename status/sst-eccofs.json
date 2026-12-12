@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "sst-eccofs",
+ "title": "ECCOFS sea surface temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T10:24:33Z",
+ "updated": "2026-12-12T10:24:33Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-08T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "sst-eccofs.json": {
+   "bytes": 12463215,
+   "sha256": "d15998c1959e041df0c9d82fd9866ce60b15e8c0eace0c5192115559be1a64d4"
+  }
+ }
+}

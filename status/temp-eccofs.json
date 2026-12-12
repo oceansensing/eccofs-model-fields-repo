@@ -1,0 +1,353 @@
+{
+ "schema": 1,
+ "product": "temp-eccofs",
+ "title": "ECCOFS temperature at Mercator's depths, daily means",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T10:24:33Z",
+ "updated": "2026-12-12T07:30:34Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-08T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "temp-eccofs-0m.json": {
+   "bytes": 12464192,
+   "sha256": "93ad9f309e6799fa725e29410405e3de76a5b29a8c150c38dee0d10fe59fb292"
+  },
+  "temp-eccofs-0m.v20261213T1200Z.json": {
+   "bytes": 12462183
+  },
+  "temp-eccofs-1062m.json": {
+   "bytes": 11638539,
+   "sha256": "8e34c016f38a4aaff85c9d1ca0510b6dbb11d27fececdaec1133c11c5c217973"
+  },
+  "temp-eccofs-1062m.v20261213T1200Z.json": {
+   "bytes": 11638504
+  },
+  "temp-eccofs-10m.json": {
+   "bytes": 12457218,
+   "sha256": "614e70545576c97f706765f5c6be4b51ac7fd15f4250f3096b022d74112cb987"
+  },
+  "temp-eccofs-10m.v20261213T1200Z.json": {
+   "bytes": 12455108
+  },
+  "temp-eccofs-110m.json": {
+   "bytes": 12413320,
+   "sha256": "cc0c5b8a36edc75b15fe16814400156291d4aabfdbbd8882f7af271165e1b88c"
+  },
+  "temp-eccofs-110m.v20261213T1200Z.json": {
+   "bytes": 12412064
+  },
+  "temp-eccofs-11m.json": {
+   "bytes": 12455070,
+   "sha256": "986b61a959b847e5947111d7cbfded3547861756bd293bdd4fc66fd36758a6a8"
+  },
+  "temp-eccofs-11m.v20261213T1200Z.json": {
+   "bytes": 12453345
+  },
+  "temp-eccofs-1245m.json": {
+   "bytes": 11639741,
+   "sha256": "054c8ad7fca06d32ddde21c7e87de6c965e52a4fc6d75b636cf9e3ce7e8a12e0"
+  },
+  "temp-eccofs-1245m.v20261213T1200Z.json": {
+   "bytes": 11639221
+  },
+  "temp-eccofs-131m.json": {
+   "bytes": 12409400,
+   "sha256": "79a1a9e57499aefbd7f7fd48a39f5dc828f5d70d19cca53bf4641f3c9632db88"
+  },
+  "temp-eccofs-131m.v20261213T1200Z.json": {
+   "bytes": 12408878
+  },
+  "temp-eccofs-13m.json": {
+   "bytes": 12453194,
+   "sha256": "28bdbbbf0f4e76dba8efaba8035b46d4b2053b73fc55e5229249fb5e3358d229"
+  },
+  "temp-eccofs-13m.v20261213T1200Z.json": {
+   "bytes": 12451548
+  },
+  "temp-eccofs-1452m.json": {
+   "bytes": 11640262,
+   "sha256": "803c745acaef8041bc3b87eb0d690889bebf584f40ef70cc6ebaf81e4234ade9"
+  },
+  "temp-eccofs-1452m.v20261213T1200Z.json": {
+   "bytes": 11639787
+  },
+  "temp-eccofs-156m.json": {
+   "bytes": 12405303,
+   "sha256": "e9ea914d5e5cd81a3046ed5f8c268b98c8aeb44e19a82a96ded45c83feac2169"
+  },
+  "temp-eccofs-156m.v20261213T1200Z.json": {
+   "bytes": 12404817
+  },
+  "temp-eccofs-1684m.json": {
+   "bytes": 11641708,
+   "sha256": "65b1bc489ce226793f71f5c86d1a08079fbc1d81c8485b3d0138aec0379efef7"
+  },
+  "temp-eccofs-1684m.v20261213T1200Z.json": {
+   "bytes": 11641812
+  },
+  "temp-eccofs-16m.json": {
+   "bytes": 12451159,
+   "sha256": "455fdbd9fcd58651d8eb69f9f151fef017d3eb2b23bea3377b18b06eab7dea6b"
+  },
+  "temp-eccofs-16m.v20261213T1200Z.json": {
+   "bytes": 12449404
+  },
+  "temp-eccofs-186m.json": {
+   "bytes": 12400636,
+   "sha256": "9c382b95051be2e0cb7f7445e22670a518c41109ec8fe07841e759e26c7ba98d"
+  },
+  "temp-eccofs-186m.v20261213T1200Z.json": {
+   "bytes": 12400348
+  },
+  "temp-eccofs-18m.json": {
+   "bytes": 12448471,
+   "sha256": "49df6bc0282360b49949b3581a93f811149ba4f48dfd8978397d7074aca76a99"
+  },
+  "temp-eccofs-18m.v20261213T1200Z.json": {
+   "bytes": 12446884
+  },
+  "temp-eccofs-1942m.json": {
+   "bytes": 11642040,
+   "sha256": "244e7ce733552b9d06da13db4fa0cf106781ccdaf4b20c35db33a80960e87831"
+  },
+  "temp-eccofs-1942m.v20261213T1200Z.json": {
+   "bytes": 11642503
+  },
+  "temp-eccofs-2225m.json": {
+   "bytes": 11640222,
+   "sha256": "fa98a59de6668cb2090a06b54ae7e104580c677faed9151ef11631bc88f0b406"
+  },
+  "temp-eccofs-2225m.v20261213T1200Z.json": {
+   "bytes": 11640008
+  },
+  "temp-eccofs-222m.json": {
+   "bytes": 12395337,
+   "sha256": "c9fff45b75a6a8e46a4a2e91dafbd8b92e230f1e59eb7f6970bc821b051bf413"
+  },
+  "temp-eccofs-222m.v20261213T1200Z.json": {
+   "bytes": 12395613
+  },
+  "temp-eccofs-22m.json": {
+   "bytes": 12444836,
+   "sha256": "dc39b2c6dc86a7d2d25c14e633b88ca86efd8bc36abd8eaed71e15db7220891b"
+  },
+  "temp-eccofs-22m.v20261213T1200Z.json": {
+   "bytes": 12443353
+  },
+  "temp-eccofs-2533m.json": {
+   "bytes": 11648807,
+   "sha256": "529f5f75ac0b442768d9414619df6184dcf4ec51ead687fa79d94924da219ed1"
+  },
+  "temp-eccofs-2533m.v20261213T1200Z.json": {
+   "bytes": 11647776
+  },
+  "temp-eccofs-25m.json": {
+   "bytes": 12441554,
+   "sha256": "2229bfa0dbaccf96f869f6ca51e294c096b884143d549c2aeb781ca80c6519c5"
+  },
+  "temp-eccofs-25m.v20261213T1200Z.json": {
+   "bytes": 12439769
+  },
+  "temp-eccofs-266m.json": {
+   "bytes": 12385177,
+   "sha256": "0f3bd2d344fdd1e7204eba790623965a657a4d3d8d1adb828c8432b50ba4939b"
+  },
+  "temp-eccofs-266m.v20261213T1200Z.json": {
+   "bytes": 12384897
+  },
+  "temp-eccofs-2866m.json": {
+   "bytes": 11650573,
+   "sha256": "5e7070b1e7029eea072172a91c0476bf614742c5b30cc7140e2abda59fd00e5b"
+  },
+  "temp-eccofs-2866m.v20261213T1200Z.json": {
+   "bytes": 11649885
+  },
+  "temp-eccofs-29m.json": {
+   "bytes": 12438077,
+   "sha256": "e84c0eaa572cdac9dece7d7b4bfaeb7c1eab7d066d8ddca36a0093a6a58ef3fd"
+  },
+  "temp-eccofs-29m.v20261213T1200Z.json": {
+   "bytes": 12436389
+  },
+  "temp-eccofs-2m.json": {
+   "bytes": 12464165,
+   "sha256": "1f59fa3f03c2a6fd7d22ac1ce891b030508f7dca3cf6b7eda450d12e83cb096d"
+  },
+  "temp-eccofs-2m.v20261213T1200Z.json": {
+   "bytes": 12462188
+  },
+  "temp-eccofs-318m.json": {
+   "bytes": 12369303,
+   "sha256": "06c93f407b5f4d4108b187df178d44fd90a6d567a5c606eb6d2da75a2db62d96"
+  },
+  "temp-eccofs-318m.v20261213T1200Z.json": {
+   "bytes": 12368890
+  },
+  "temp-eccofs-3221m.json": {
+   "bytes": 11649622,
+   "sha256": "889234212cfc1a8bc441243f15e012e62151d16dc5ac495851b1b9a57c00bddf"
+  },
+  "temp-eccofs-3221m.v20261213T1200Z.json": {
+   "bytes": 11649178
+  },
+  "temp-eccofs-34m.json": {
+   "bytes": 12434453,
+   "sha256": "b61622e8bbc42980f96b03ec3ed49c8e734bc916418eee5c4f4305ce9afb3ccf"
+  },
+  "temp-eccofs-34m.v20261213T1200Z.json": {
+   "bytes": 12432491
+  },
+  "temp-eccofs-3597m.json": {
+   "bytes": 11656171,
+   "sha256": "6f0d1b6b41a51d7a2f96ef2120c924f4f858e8ccb3c5da6158feb8b1c2922889"
+  },
+  "temp-eccofs-3597m.v20261213T1200Z.json": {
+   "bytes": 11655905
+  },
+  "temp-eccofs-380m.json": {
+   "bytes": 12338814,
+   "sha256": "ea853357b0f9f467c8d82876c4d32a0fbb4e4475d96e0aacc2d415f0bbaf99a9"
+  },
+  "temp-eccofs-380m.v20261213T1200Z.json": {
+   "bytes": 12338898
+  },
+  "temp-eccofs-3992m.json": {
+   "bytes": 11661044,
+   "sha256": "45088a1a59a95ff3b112c349703c54242b9c961e50ebb37cc0ebdb7da5d57c85"
+  },
+  "temp-eccofs-3992m.v20261213T1200Z.json": {
+   "bytes": 11661047
+  },
+  "temp-eccofs-3m.json": {
+   "bytes": 12464177,
+   "sha256": "11fb05a8e8b28f279181a188712a1b99df175a771884d8627fb5ff662bbe4b42"
+  },
+  "temp-eccofs-3m.v20261213T1200Z.json": {
+   "bytes": 12462317
+  },
+  "temp-eccofs-40m.json": {
+   "bytes": 12430772,
+   "sha256": "c287928b40ea4ab8578208e88fc8b73e9cfbb4957ad764248ca4921d3473107b"
+  },
+  "temp-eccofs-40m.v20261213T1200Z.json": {
+   "bytes": 12428855
+  },
+  "temp-eccofs-4405m.json": {
+   "bytes": 11664652,
+   "sha256": "2dc2fd8ceb76cced69c3675da52c907fc7a9c1e1d0bd038f3410058c663af357"
+  },
+  "temp-eccofs-4405m.v20261213T1200Z.json": {
+   "bytes": 11664571
+  },
+  "temp-eccofs-454m.json": {
+   "bytes": 12259722,
+   "sha256": "09cace4d2773ce032cfc5b3fe55d58c005193e6bc64faaf2750b53013020ac5e"
+  },
+  "temp-eccofs-454m.v20261213T1200Z.json": {
+   "bytes": 12258867
+  },
+  "temp-eccofs-47m.json": {
+   "bytes": 12428198,
+   "sha256": "7a5088633b85edecde38dee9487feafe20e96d91e22a591fee1af0966faa515e"
+  },
+  "temp-eccofs-47m.v20261213T1200Z.json": {
+   "bytes": 12426824
+  },
+  "temp-eccofs-4833m.json": {
+   "bytes": 11685561,
+   "sha256": "2f272ee5eeca184522b9a2633f278493e611fafc7a0fc1deb08dcb690b5f83f1"
+  },
+  "temp-eccofs-4833m.v20261213T1200Z.json": {
+   "bytes": 11685012
+  },
+  "temp-eccofs-4m.json": {
+   "bytes": 12464162,
+   "sha256": "bb2c7521b28b1af362f490e4fe4f2a7e4d832875d35e9031f256ba56428fa4f1"
+  },
+  "temp-eccofs-4m.v20261213T1200Z.json": {
+   "bytes": 12462340
+  },
+  "temp-eccofs-541m.json": {
+   "bytes": 12163487,
+   "sha256": "fd2aeb0113631a36d391206d46b37d9d43f3fbd2dd774e52163aced522c1f334"
+  },
+  "temp-eccofs-541m.v20261213T1200Z.json": {
+   "bytes": 12163001
+  },
+  "temp-eccofs-56m.json": {
+   "bytes": 12425207,
+   "sha256": "9e6149e555b8918f0fffa79261a353cc6364d23e32dbbe3eeae63194c7262d45"
+  },
+  "temp-eccofs-56m.v20261213T1200Z.json": {
+   "bytes": 12424106
+  },
+  "temp-eccofs-5m.json": {
+   "bytes": 12461696,
+   "sha256": "6ef28ab6ab370cfc6ca567c130991d8b72101df944a57aa84260b9dbdfe7ea57"
+  },
+  "temp-eccofs-5m.v20261213T1200Z.json": {
+   "bytes": 12459748
+  },
+  "temp-eccofs-644m.json": {
+   "bytes": 12054896,
+   "sha256": "8828d518da0bec522e66ffd0f00b394a1848a41caedea97d03260e5d0fe9d7fe"
+  },
+  "temp-eccofs-644m.v20261213T1200Z.json": {
+   "bytes": 12054990
+  },
+  "temp-eccofs-66m.json": {
+   "bytes": 12422059,
+   "sha256": "c11d4594976cf1bb71c79265484e0b87f1098f39e4b5258dd0c95ca808e6972f"
+  },
+  "temp-eccofs-66m.v20261213T1200Z.json": {
+   "bytes": 12421269
+  },
+  "temp-eccofs-6m.json": {
+   "bytes": 12460099,
+   "sha256": "ebde4d5182133979be40c329bde98a88cc0826f39265d245e95d5c0f44d12143"
+  },
+  "temp-eccofs-6m.v20261213T1200Z.json": {
+   "bytes": 12457960
+  },
+  "temp-eccofs-763m.json": {
+   "bytes": 11887802,
+   "sha256": "1b26448a3cc0dcf2cf5b74df37bbb9b7d6c7df4a2d41d1dc72b27d6b384cfe51"
+  },
+  "temp-eccofs-763m.v20261213T1200Z.json": {
+   "bytes": 11887034
+  },
+  "temp-eccofs-78m.json": {
+   "bytes": 12418989,
+   "sha256": "ef69c915a2aa4d4a024981d9da87dcfb1c4602bf95299ee6a79b27bd097c88cb"
+  },
+  "temp-eccofs-78m.v20261213T1200Z.json": {
+   "bytes": 12418881
+  },
+  "temp-eccofs-8m.json": {
+   "bytes": 12458696,
+   "sha256": "191792a464e7507949b8cf08eee5a898b5a216e54904772955527c4e33a6a2d9"
+  },
+  "temp-eccofs-8m.v20261213T1200Z.json": {
+   "bytes": 12456562
+  },
+  "temp-eccofs-902m.json": {
+   "bytes": 11650800,
+   "sha256": "ffbeed0a384529dd7f671a26e1de4f4a2c10a10b9436bab5f696757fe4c68c22"
+  },
+  "temp-eccofs-902m.v20261213T1200Z.json": {
+   "bytes": 11649596
+  },
+  "temp-eccofs-92m.json": {
+   "bytes": 12416002,
+   "sha256": "13b49b4ae096495da448adb8a972cc947336f79c54ebcda4e03478e92ff38fe6"
+  },
+  "temp-eccofs-92m.v20261213T1200Z.json": {
+   "bytes": 12415583
+  }
+ }
+}

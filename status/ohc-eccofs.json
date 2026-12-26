@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "ohc-eccofs",
+ "title": "ECCOFS ocean heat content",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:27:31Z",
+ "began": "2026-12-26T10:19:13Z",
+ "updated": "2026-12-26T01:31:31Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": "2026-12-20T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "ohc-eccofs.json": {
+   "bytes": 12068119,
+   "sha256": "2b05f7377a3d3c9b63928cb1e1db91bc36f6a929651d02a25d41c173f8167672"
+  },
+  "ohc-eccofs.v20261226T0000Z.json": {
+   "bytes": 12067664
+  }
+ }
+}

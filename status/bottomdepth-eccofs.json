@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "bottomdepth-eccofs",
+ "title": "ECCOFS depth of the bottom level",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:27:31Z",
+ "began": "2026-12-26T10:19:13Z",
+ "updated": "2026-12-26T01:31:31Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": "2026-12-20T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "bottomdepth-eccofs.json": {
+   "bytes": 13233547,
+   "sha256": "5c9f3157e2ff5699af33b01ef91e158fb3d609a5f6203099ceaaae5a4ed05e5f"
+  },
+  "bottomdepth-eccofs.v20261226T0000Z.json": {
+   "bytes": 13233060
+  }
+ }
+}

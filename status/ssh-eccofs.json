@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "ssh-eccofs",
+ "title": "ECCOFS sea surface height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:27:31Z",
+ "began": "2026-12-26T10:19:13Z",
+ "updated": "2026-12-26T10:27:31Z",
+ "hour": "2026-12-26T12:00:00Z",
+ "modelRun": "2026-12-20T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-26T12:00:00Z"
+ ],
+ "files": {
+  "ssh-eccofs.json": {
+   "bytes": 12698124,
+   "sha256": "259ba38b4d69e2d8cddc236822b9dd60f6e7c2c8f0a71bb857d13c0522e1f8ec"
+  },
+  "ssh-eccofs.v20261226T0900Z.json": {
+   "bytes": 12902841
+  },
+  "ssh-eccofs.v20261226T1200Z.json": {
+   "bytes": 12695731
+  }
+ }
+}

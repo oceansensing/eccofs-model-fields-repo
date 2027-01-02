@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "bottoms-eccofs",
+ "title": "ECCOFS bottom salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:24:52Z",
+ "began": "2027-01-02T16:18:53Z",
+ "updated": "2027-01-02T10:43:27Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": "2026-12-29T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "bottoms-eccofs.json": {
+   "bytes": 12435187,
+   "sha256": "161fc668da1c1da7b778713f412ab7ed08f479205a391651f2d00a9dc0473435"
+  },
+  "bottoms-eccofs.v20270102T0000Z.json": {
+   "bytes": 12434716
+  }
+ }
+}

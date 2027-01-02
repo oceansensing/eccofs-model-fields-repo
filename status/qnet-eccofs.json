@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "qnet-eccofs",
+ "title": "ECCOFS surface net heat flux, daily mean",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:24:52Z",
+ "began": "2027-01-02T16:19:33Z",
+ "updated": "2027-01-02T10:43:27Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2026-12-29T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "qnet-eccofs.json": {
+   "bytes": 13021564,
+   "sha256": "bb2e00bbd1bbdccc089703947e738df03f83902f019736f5dc9bdcf9df2dec3e"
+  },
+  "qnet-eccofs.v20270102T1200Z.json": {
+   "bytes": 13020833
+  }
+ }
+}
